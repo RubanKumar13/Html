@@ -1,0 +1,21 @@
+table,th,td{
+    /* border-width: 2px;
+    border-color: black;
+    border-style: solid; */
+    border: 2px red solid;
+    border-collapse:collapse;
+}
+/* th{
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+    border-collapse:collapse;
+}
+td{
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+    border-collapse:collapse;
+} */
+
+/* shorthand property */
